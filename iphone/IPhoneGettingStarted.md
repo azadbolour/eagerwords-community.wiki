@@ -22,7 +22,7 @@ The iPhone app allows you to play as a guest against the EagerWords bot.
 On the landing page, select the level of bot play and the play speed, then
 tap on _Start Game_ to move to the play page and start playing.
 
-TODO. Add screenshot.
+![landing image](./landing.png)
 
 On the game page, move letters to the board and tap 'Play' to post a word. The
 bot will play a word in response. Repeat.
@@ -36,7 +36,7 @@ To move a letter:
 The app will often pre-select the slot to be filled, in an attempt to eliminate the first step.
 To select a different destination slot, just tap on it.
 
-TODO. Add screenshot.
+![play image](./play.png)
 
 ## Takeover
 
